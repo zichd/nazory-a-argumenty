@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Fri, 27 Nov 2026 19:54:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:52:48 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny úterní komentáře s Petrem Schwarzem</title>
-      <description>Sedmatřicet let po Listopadu vzpomínejme i na to, co se nepovedlo. Vládní koalice znovu splétá bič na neziskovky. V Česko-německém diskusním fóru by měl zaznít i hlas AfD a české SPD. Starý dobrý nový Bond. Humor ve veřejnoprávní televizi. Ještě že na nás nepadá kolektivní vina</description>
-      <guid isPermaLink="false">8d463194-a9ab-3a19-9408-fce58664a28f</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/25951461-e90e-48f0-a66f-f31928ab65ff.mp3" length="36567981" type="audio/mpeg"/>
-      <pubDate>Tue, 17 Nov 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1524</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny středeční komentáře s Ondřejem Konrádem</title>
       <description>17. listopad. Pražský okruh, tak to je neskutečná trasa. Dialog Milionu chvilek s ministry nebude, i když by byl legitimní. Krutě přísné Švédsko: deportuje a odebírá občanství. Nejdražší veřejně prospěšná firma na světě. Moderuje Ondřej Konrád.</description>
@@ -101,6 +93,14 @@
       <guid isPermaLink="false">d89b228c-4dd7-39f7-b17f-eaf4a203bea1</guid>
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/1ccc8d82-9b87-4a82-b656-f725678352cd.mp3" length="37470573" type="audio/mpeg"/>
       <pubDate>Fri, 27 Nov 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1561</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny sobotní komentáře s Kamilou Pešekovou</title>
+      <description>Evropský bílý ručník do geopolitického ringu. S končícím Lex Ukrajina mohou skončit i daňové úlevy pro dary Ukrajině. Byla by to státní hanba. Projekt Společná budoucnost. Co píše Havel Radokovi</description>
+      <guid isPermaLink="false">37745c20-fe90-30b3-875a-c2a232c6c27d</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/55b94949-8e12-4a47-9999-c95abd6c4157.mp3" length="37465389" type="audio/mpeg"/>
+      <pubDate>Sat, 28 Nov 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1561</itunes:duration>
     </item>
   </channel>
