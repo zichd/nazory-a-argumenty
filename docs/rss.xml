@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:11:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:01:08 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny čtvrteční komentáře s Petrem Hartmanem</title>
-      <description>Má u nás vláda podporu většiny společnosti? Koalice demonstrantům neustoupí, opozice na to musí reagovat. Francouzskou levici ani Le Penovou Ukrajina nepálí. Deportace do Rwandy. Kam až Evropa ustoupí ze svých hodnot? Zaměstnanecké akcie dávají smysl i v českém podnikání. Moderuje Petr Hartman.</description>
-      <guid isPermaLink="false">1169ce08-6020-3cd0-ac6e-228e1d177d69</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/9062891e-55bd-4100-8660-3101f0dd3eca.mp3" length="37411245" type="audio/mpeg"/>
-      <pubDate>Thu, 19 Nov 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1559</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny páteční komentáře s Petrem Schwarzem</title>
       <description>Tři staří pánové chtějí mír. Na okraj jednání Si–Trump–Putin. Máme primátora Prahy a Senát. Za co trestají ruské sportovce. A na konec glosa Evy Turnové. Moderuje Petr Schwarz.</description>
@@ -102,6 +94,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/0310b492-09b4-46ed-8fb0-b8538bb7018e.mp3" length="37480365" type="audio/mpeg"/>
       <pubDate>Sun, 29 Nov 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1562</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny pondělní komentáře s Janem Fingerlandem</title>
+      <description>Dluhové letadlo z dílny Babišovy vlády začíná ztrácet výšku. Mzdy, platy a výdělky. Neshody Ruska a Severní Koreje. Švarcsystém jako nová norma? Organizovaný odpor uchránil Česko před destrukcí zákoníku práce. A na konec glosa Ondřeje Neffa. Moderuje Jan Fingerland.</description>
+      <guid isPermaLink="false">90dc05d7-c28d-358a-9bf3-6544899439f4</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/f3757f2d-b39d-4d6c-b644-acf11c744269.mp3" length="37471725" type="audio/mpeg"/>
+      <pubDate>Mon, 30 Nov 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1561</itunes:duration>
     </item>
   </channel>
 </rss>
