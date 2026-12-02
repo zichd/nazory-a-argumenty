@@ -11,7 +11,7 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:01:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:54:19 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
@@ -101,6 +101,14 @@
       <guid isPermaLink="false">90dc05d7-c28d-358a-9bf3-6544899439f4</guid>
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/f3757f2d-b39d-4d6c-b644-acf11c744269.mp3" length="37471725" type="audio/mpeg"/>
       <pubDate>Mon, 30 Nov 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1561</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny úterní komentáře s Petrem Hartmanem</title>
+      <description>Slib, že nám nebudou vládnout nemehla, Babišovi nevyšel. Španělé chtějí jiného premiéra, jinou politiku, nebo jiné Španělsko. Rusko-ukrajinská karta se zdá být pro AfD snadnější voličská hra než reálná ekonomická reforma. Mise armády nebyly odsouhlaseny. Zůna má být ministrem obrany České republiky, nikoli SPD. A na konec glosa Ivy Pekárkové. Moderuje Petr Hartman.</description>
+      <guid isPermaLink="false">9badc209-d989-371f-93a7-d09e28f1a521</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/af44ce84-b728-4fdd-b8f8-93af5fb7f09d.mp3" length="37467117" type="audio/mpeg"/>
+      <pubDate>Tue, 01 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1561</itunes:duration>
     </item>
   </channel>
