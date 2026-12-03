@@ -11,26 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:54:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:17:36 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny páteční komentáře s Petrem Schwarzem</title>
-      <description>Tři staří pánové chtějí mír. Na okraj jednání Si–Trump–Putin. Máme primátora Prahy a Senát. Za co trestají ruské sportovce. A na konec glosa Evy Turnové. Moderuje Petr Schwarz.</description>
-      <guid isPermaLink="false">0e09f7f2-2afc-39a2-9a61-080f97048484</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/31d8e69d-1e8b-41c8-9f18-13ecf42f66db.mp3" length="37439469" type="audio/mpeg"/>
-      <pubDate>Fri, 20 Nov 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1560</itunes:duration>
-    </item>
-    <item>
-      <title>Poslechněte si všechny sobotní komentáře s Patricií Polanskou</title>
-      <description>Rusko počítá své mrtvé. Michel Houllebecq před soudem. Ale jakým? Problém bezdomovectví jako vysvědčení pro celou společnost. Přese všechno i umělá inteligence má své mouchy. Sedmatřicet let po listopadu 1989 vzpomínejme i na to, co se nepovedlo. Nejdražší veřejně prospěšná firma na světě</description>
-      <guid isPermaLink="false">955502b0-2b8f-3eb5-99cf-5f3c5956f17b</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/af35ebf3-d8f9-42b2-85b7-332b1c6b120f.mp3" length="37210221" type="audio/mpeg"/>
-      <pubDate>Sat, 21 Nov 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1550</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny nedělní komentáře s Patricií Polanskou</title>
       <description>Andreje Babiše i Milion chvilek čeká obtížná zkouška. Opakování senátních voleb ve Žďáru. Kallasová a pozvánka Evropanů do Moskvy. Burzy zasáhl výprodej AI, ani Anthropic tomu nezabránil. Pravda se poznává zpětně. Humor v médiích</description>
@@ -109,6 +93,22 @@
       <guid isPermaLink="false">9badc209-d989-371f-93a7-d09e28f1a521</guid>
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/af44ce84-b728-4fdd-b8f8-93af5fb7f09d.mp3" length="37467117" type="audio/mpeg"/>
       <pubDate>Tue, 01 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1561</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny středeční komentáře s Ondřejem Konrádem</title>
+      <description>Dávka pokusných králíků. O osudu Zůny nerozhoduje ani prezident, ani premiér, ale Tomio Okamura. Trump opět rozehrál celní poker. Rusko se vrací do Asie. Chuck Schumar obhájil vedení Senátu. Co to znamená pro demokraty? Moderuje Ondřej Konrád.</description>
+      <guid isPermaLink="false">2fd98a30-4860-3492-94e7-3e1a891f6fa9</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/db10a161-47ee-4782-bdbb-331b09e8b641.mp3" length="37351341" type="audio/mpeg"/>
+      <pubDate>Wed, 02 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1556</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny čtvrteční komentáře s Kamilou Pešekovou</title>
+      <description>Europoslanci upozorňující na problémy ve své zemi nejsou udavači. Situace v Gaze. Prezident zaútočil na Zůnu. Možná po dohodě s premiérem. Zavřená estonsko-ruská hranice. Zemřel Warren Buffett, trpělivý investor ze staré školy. Moderuje Kamila Pešeková.</description>
+      <guid isPermaLink="false">377f5ca2-8eca-3d41-9b68-2b6a1e5da8fd</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/66f7b2dd-5166-40f1-814e-3fad94f5a706.mp3" length="37466541" type="audio/mpeg"/>
+      <pubDate>Thu, 03 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1561</itunes:duration>
     </item>
   </channel>
