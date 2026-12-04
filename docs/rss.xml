@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:17:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:41:16 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny nedělní komentáře s Patricií Polanskou</title>
-      <description>Andreje Babiše i Milion chvilek čeká obtížná zkouška. Opakování senátních voleb ve Žďáru. Kallasová a pozvánka Evropanů do Moskvy. Burzy zasáhl výprodej AI, ani Anthropic tomu nezabránil. Pravda se poznává zpětně. Humor v médiích</description>
-      <guid isPermaLink="false">a5707af1-9a8f-3a2a-9437-c29068b2d43d</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/8381ff6c-7b0c-4eb4-bc13-bf8c499e0f5f.mp3" length="36031725" type="audio/mpeg"/>
-      <pubDate>Sun, 22 Nov 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1501</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny pondělní komentáře s Ondřejem Konrádem</title>
       <description>Majitelé a šéfové firem mají obavy z fungování státu. Vláda ho nezlepšuje. Vývoj superdávky a nájemného. K čemu je ochotná koalice ochotných? Jedna školní třída týdně. Kuba přichází o budoucnost. A na konec glosa Ondřeje Neffa. Moderuje Ondřej Konrád.</description>
@@ -109,6 +101,14 @@
       <guid isPermaLink="false">377f5ca2-8eca-3d41-9b68-2b6a1e5da8fd</guid>
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/66f7b2dd-5166-40f1-814e-3fad94f5a706.mp3" length="37466541" type="audio/mpeg"/>
       <pubDate>Thu, 03 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1561</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny páteční komentáře s Petrem Schwarzem</title>
+      <description>O čem sní Andrej Babiš doopravdy? Babiš s Polsku. „Kobyla má větší cenu než člověk.“ Je Evropa opravdu německá? A na konec glosa Evy Turnové. Moderuje Petr Schwarz.</description>
+      <guid isPermaLink="false">fe662bf0-74de-31da-8129-c7865b7f3423</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/fbbf58c5-22e2-443b-b3f9-7c4a13a42d54.mp3" length="37458477" type="audio/mpeg"/>
+      <pubDate>Fri, 04 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1561</itunes:duration>
     </item>
   </channel>
