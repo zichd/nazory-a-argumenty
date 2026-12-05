@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:41:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:13:33 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny pondělní komentáře s Ondřejem Konrádem</title>
-      <description>Majitelé a šéfové firem mají obavy z fungování státu. Vláda ho nezlepšuje. Vývoj superdávky a nájemného. K čemu je ochotná koalice ochotných? Jedna školní třída týdně. Kuba přichází o budoucnost. A na konec glosa Ondřeje Neffa. Moderuje Ondřej Konrád.</description>
-      <guid isPermaLink="false">998097e5-abbf-34db-ba1e-3befc2fe6a70</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/9a882387-f012-449d-8db7-185a472e1383.mp3" length="37349037" type="audio/mpeg"/>
-      <pubDate>Mon, 23 Nov 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1556</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny úterní komentáře s Petrem Hartmanem</title>
       <description>ODS může být buď vyhraněná, nebo spolupracující. Mine ji osud sociálních demokratů? Nový pokus o novou SOCDEM. EU a Británie se sbližují, na britské peníze se ale Babiš ještě načeká. Genocida Rohingů uznána. Ropné mafie zhatily světovou klimatickou konferenci COP31 v Antalyi. Oteplování pokračuje. Moderuje Petr Hartman.</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/fbbf58c5-22e2-443b-b3f9-7c4a13a42d54.mp3" length="37458477" type="audio/mpeg"/>
       <pubDate>Fri, 04 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1561</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny sobotní komentáře s Petrem Schwarzem</title>
+      <description>Zpráva o unášení dětí odhaluje Kreml ve vší zrůdnosti. Trumpův mír v Kongu rok poté. Humor v médiích. Mzdy a platy čeká růst, v rámci evropského srovnání se ale příjem českých zaměstnanců postupně propadá. Dávka pokusných králíků. Slib, že nám nebudou vládnout nemehla, Babišovi nevyšel</description>
+      <guid isPermaLink="false">a0a6f35e-f758-36ab-a23d-70d1cce47e2b</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/858d2581-b8ff-43bc-b744-2d87d066daed.mp3" length="37406061" type="audio/mpeg"/>
+      <pubDate>Sat, 05 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1559</itunes:duration>
     </item>
   </channel>
 </rss>
