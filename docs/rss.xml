@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:13:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:14:51 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny úterní komentáře s Petrem Hartmanem</title>
-      <description>ODS může být buď vyhraněná, nebo spolupracující. Mine ji osud sociálních demokratů? Nový pokus o novou SOCDEM. EU a Británie se sbližují, na britské peníze se ale Babiš ještě načeká. Genocida Rohingů uznána. Ropné mafie zhatily světovou klimatickou konferenci COP31 v Antalyi. Oteplování pokračuje. Moderuje Petr Hartman.</description>
-      <guid isPermaLink="false">809f43e8-8186-3497-8b47-d074f523667f</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/16f49085-4504-4ecb-8d1c-344ec252e134.mp3" length="37471725" type="audio/mpeg"/>
-      <pubDate>Tue, 24 Nov 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1561</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny středeční komentáře s Ondřejem Konrádem</title>
       <description>Až se zima zeptá… Na plyn už se zeptala. Půjdou ODS a TOP 09 dál vedle sebe, nebo Spolu? Trumpova lobby vrátila šéfa Nvidie do hry. Asi toho moc ví. Dánská premiérka zklamala i potěšila. A na konec glosa Ivy Pekárkové. Moderuje Ondřej Konrád.</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/858d2581-b8ff-43bc-b744-2d87d066daed.mp3" length="37406061" type="audio/mpeg"/>
       <pubDate>Sat, 05 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1559</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny nedělní komentáře s Petrem Schwarzem</title>
+      <description>Chvilka napětí. SPD a Motoristé zneužívají svěřené resorty ke kulturním válkám. Mafie, policie a nevyjasněná vražda italského soudce. Za vším hledej levici. Trump opět rozehrál celní poker. Zemřel Warren Buffet</description>
+      <guid isPermaLink="false">9cd82595-70a8-36cb-9f44-35fdccf493de</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/d13c6aa8-dfe9-48c3-bb08-a625e965224c.mp3" length="37237869" type="audio/mpeg"/>
+      <pubDate>Sun, 06 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1552</itunes:duration>
     </item>
   </channel>
 </rss>
