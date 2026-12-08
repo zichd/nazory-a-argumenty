@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:14:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:27:56 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny středeční komentáře s Ondřejem Konrádem</title>
-      <description>Až se zima zeptá… Na plyn už se zeptala. Půjdou ODS a TOP 09 dál vedle sebe, nebo Spolu? Trumpova lobby vrátila šéfa Nvidie do hry. Asi toho moc ví. Dánská premiérka zklamala i potěšila. A na konec glosa Ivy Pekárkové. Moderuje Ondřej Konrád.</description>
-      <guid isPermaLink="false">1b7d8968-cf3e-3eda-834d-0383b452b68e</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/752cf071-c680-4b5a-b815-2e04f71c99b2.mp3" length="37484397" type="audio/mpeg"/>
-      <pubDate>Wed, 25 Nov 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1562</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny čtvrteční komentáře s Janem Fingerlandem</title>
       <description>V nového unijním rozpočtu se nejvíc škrtá tam, kde je to pro Evropu nejhorší. V USA vypukne politická válka mezi Bílým domem a Kongresem. Magyar na Ukrajině a maďarsko-ukrajinské vztahy. Europarlament varuje Babiše, že si způsobem rušení poplatků ČT a ČRo vyrábí evropský problém. SPD drží premiéra Babiše v ohrádce. Moderuje Jan Fingerland.</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/d13c6aa8-dfe9-48c3-bb08-a625e965224c.mp3" length="37237869" type="audio/mpeg"/>
       <pubDate>Sun, 06 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1552</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny pondělní komentáře s Ondřejem Konrádem</title>
+      <description>SPD Tomia Okamury brání vládní koalici plnit její program. Nemovitosti. Přichází čas výhodných nabídek, nebo jen nová realita cen na trhu? Výbuch v Sarově. Česko jako daňový ráj. A na konec glosa Ondřeje Neffa. Moderuje Ondřej Konrád.</description>
+      <guid isPermaLink="false">07bb3b95-9672-3804-9f3c-cd43bcfcf30a</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/6d270cde-6bd3-41b6-b725-449a731c5b32.mp3" length="37347309" type="audio/mpeg"/>
+      <pubDate>Mon, 07 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1556</itunes:duration>
     </item>
   </channel>
 </rss>
