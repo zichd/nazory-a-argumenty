@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:26:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:20:44 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny sobotní komentáře s Kamilou Pešekovou</title>
-      <description>Evropský bílý ručník do geopolitického ringu. S končícím Lex Ukrajina mohou skončit i daňové úlevy pro dary Ukrajině. Byla by to státní hanba. Projekt Společná budoucnost. Co píše Havel Radokovi</description>
-      <guid isPermaLink="false">37745c20-fe90-30b3-875a-c2a232c6c27d</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/55b94949-8e12-4a47-9999-c95abd6c4157.mp3" length="37465389" type="audio/mpeg"/>
-      <pubDate>Sat, 28 Nov 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1561</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny nedělní komentáře s Kamilou Pešekovou</title>
       <description>Vydírací taktika středoevropských zemí narazila do severní zdi. Jak Andrej Babiš překonal nejtemnější představy TGM. Napjatý advent syrských křesťanů. Objevné české výstavy v Paříži. Užívejme si advent, protože tak je to správně! Trumpova lobby vrátila šéfa Nvidie do hry. Asi toho moc ví</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/23cb0fa5-504d-49a5-bf21-8ae9bc4da668.mp3" length="37466541" type="audio/mpeg"/>
       <pubDate>Wed, 09 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1561</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny čtvrteční komentáře s Janem Fingerlandem</title>
+      <description>Babišův střet zájmů dominuje ročnímu výročí jeho vlády. AOC míří do Senátu. Koho nasadí americká levice do boje o Bílý dům? Když padají automobilové ikony. Kompromis není totéž, co potupný obrat. Co ohrožuje naši politiku</description>
+      <guid isPermaLink="false">582bd00a-9e35-3249-bcb0-7ae12a37fd3c</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/543131b6-31d1-4ecf-9252-8c3050c53bf0.mp3" length="37387629" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1558</itunes:duration>
     </item>
   </channel>
 </rss>
