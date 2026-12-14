@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Sun, 13 Dec 2026 02:48:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:26:00 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny úterní komentáře s Petrem Hartmanem</title>
-      <description>Slib, že nám nebudou vládnout nemehla, Babišovi nevyšel. Španělé chtějí jiného premiéra, jinou politiku, nebo jiné Španělsko. Rusko-ukrajinská karta se zdá být pro AfD snadnější voličská hra než reálná ekonomická reforma. Mise armády nebyly odsouhlaseny. Zůna má být ministrem obrany České republiky, nikoli SPD. A na konec glosa Ivy Pekárkové. Moderuje Petr Hartman.</description>
-      <guid isPermaLink="false">9badc209-d989-371f-93a7-d09e28f1a521</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/af44ce84-b728-4fdd-b8f8-93af5fb7f09d.mp3" length="37467117" type="audio/mpeg"/>
-      <pubDate>Tue, 01 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1561</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny středeční komentáře s Ondřejem Konrádem</title>
       <description>Dávka pokusných králíků. O osudu Zůny nerozhoduje ani prezident, ani premiér, ale Tomio Okamura. Trump opět rozehrál celní poker. Rusko se vrací do Asie. Chuck Schumar obhájil vedení Senátu. Co to znamená pro demokraty? Moderuje Ondřej Konrád.</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/235eab21-eb70-4fa2-91a9-c2a242de8b48.mp3" length="36880173" type="audio/mpeg"/>
       <pubDate>Sat, 12 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1537</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny nedělní komentáře s Ondřejem Konrádem</title>
+      <description>Rakousko udělalo malinký krůček ke zvýšení své obranyschopnosti. Babiš v Hanoji, Tusk v Pekingu. Cílem bylo srovnat obchod a v případě Tuska i mír na Ukrajině. Šíření nenávisti se vláda rozhodla ignorovat. Make Love not War. Andrej Babiš byl před rokem potřetí jmenován premiérem. Posbírej teď, rozluštíš později</description>
+      <guid isPermaLink="false">72be1f80-ecb3-374e-9d7f-76eb378ad116</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/9129f260-66a9-4fd9-a56f-ccf095138b99.mp3" length="36740781" type="audio/mpeg"/>
+      <pubDate>Sun, 13 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1531</itunes:duration>
     </item>
   </channel>
 </rss>
