@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:26:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:33:59 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny středeční komentáře s Ondřejem Konrádem</title>
-      <description>Dávka pokusných králíků. O osudu Zůny nerozhoduje ani prezident, ani premiér, ale Tomio Okamura. Trump opět rozehrál celní poker. Rusko se vrací do Asie. Chuck Schumar obhájil vedení Senátu. Co to znamená pro demokraty? Moderuje Ondřej Konrád.</description>
-      <guid isPermaLink="false">2fd98a30-4860-3492-94e7-3e1a891f6fa9</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/db10a161-47ee-4782-bdbb-331b09e8b641.mp3" length="37351341" type="audio/mpeg"/>
-      <pubDate>Wed, 02 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1556</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny čtvrteční komentáře s Kamilou Pešekovou</title>
       <description>Europoslanci upozorňující na problémy ve své zemi nejsou udavači. Situace v Gaze. Prezident zaútočil na Zůnu. Možná po dohodě s premiérem. Zavřená estonsko-ruská hranice. Zemřel Warren Buffett, trpělivý investor ze staré školy. Moderuje Kamila Pešeková.</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/9129f260-66a9-4fd9-a56f-ccf095138b99.mp3" length="36740781" type="audio/mpeg"/>
       <pubDate>Sun, 13 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1531</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny pondělní komentáře s Kamilou Pešekovou</title>
+      <description>Robert Fico ukazuje, jak v předvolebním roce rozvrátit hospodaření státu. Komu pomůže vánoční příměří? Žádost o omezení Airbnb znovu na stole. Demokraté se mohli postavit proti Trumpově válce. Raději počkají do jara. A na konec glosa Ondřeje Neffa. Moderuje Kamila Pešeková.</description>
+      <guid isPermaLink="false">7977367a-ca0c-3a0e-8105-fb37afa83351</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/966da1ee-bea6-4a89-b8e2-455f4242da8b.mp3" length="37320813" type="audio/mpeg"/>
+      <pubDate>Mon, 14 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1555</itunes:duration>
     </item>
   </channel>
 </rss>
