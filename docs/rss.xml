@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:33:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:00:03 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny čtvrteční komentáře s Kamilou Pešekovou</title>
-      <description>Europoslanci upozorňující na problémy ve své zemi nejsou udavači. Situace v Gaze. Prezident zaútočil na Zůnu. Možná po dohodě s premiérem. Zavřená estonsko-ruská hranice. Zemřel Warren Buffett, trpělivý investor ze staré školy. Moderuje Kamila Pešeková.</description>
-      <guid isPermaLink="false">377f5ca2-8eca-3d41-9b68-2b6a1e5da8fd</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/66f7b2dd-5166-40f1-814e-3fad94f5a706.mp3" length="37466541" type="audio/mpeg"/>
-      <pubDate>Thu, 03 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1561</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny páteční komentáře s Petrem Schwarzem</title>
       <description>O čem sní Andrej Babiš doopravdy? Babiš s Polsku. „Kobyla má větší cenu než člověk.“ Je Evropa opravdu německá? A na konec glosa Evy Turnové. Moderuje Petr Schwarz.</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/966da1ee-bea6-4a89-b8e2-455f4242da8b.mp3" length="37320813" type="audio/mpeg"/>
       <pubDate>Mon, 14 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1555</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny úterní komentáře s Petrem Hartmanem</title>
+      <description>S hledáním svého prezidenta se koalice zapotí. Možná to nakonec vzdá. Policejní prezident na odchodu. Izraelská vláda: pohled zblízka. Čeká nás „renesance Evropy“? A nakonec glosa Ivy Pekárkové. Moderuje Petr Hartman.</description>
+      <guid isPermaLink="false">782b039b-1c23-391f-8719-1081065f26b3</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/15171c61-03e8-4b58-9959-92b73604ca4e.mp3" length="37468845" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1561</itunes:duration>
     </item>
   </channel>
 </rss>
