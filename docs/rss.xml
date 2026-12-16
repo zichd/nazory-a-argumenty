@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:14:53 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny páteční komentáře s Petrem Schwarzem</title>
-      <description>O čem sní Andrej Babiš doopravdy? Babiš s Polsku. „Kobyla má větší cenu než člověk.“ Je Evropa opravdu německá? A na konec glosa Evy Turnové. Moderuje Petr Schwarz.</description>
-      <guid isPermaLink="false">fe662bf0-74de-31da-8129-c7865b7f3423</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/fbbf58c5-22e2-443b-b3f9-7c4a13a42d54.mp3" length="37458477" type="audio/mpeg"/>
-      <pubDate>Fri, 04 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1561</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny sobotní komentáře s Petrem Schwarzem</title>
       <description>Zpráva o unášení dětí odhaluje Kreml ve vší zrůdnosti. Trumpův mír v Kongu rok poté. Humor v médiích. Mzdy a platy čeká růst, v rámci evropského srovnání se ale příjem českých zaměstnanců postupně propadá. Dávka pokusných králíků. Slib, že nám nebudou vládnout nemehla, Babišovi nevyšel</description>
@@ -109,6 +101,14 @@
       <guid isPermaLink="false">782b039b-1c23-391f-8719-1081065f26b3</guid>
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/15171c61-03e8-4b58-9959-92b73604ca4e.mp3" length="37468845" type="audio/mpeg"/>
       <pubDate>Tue, 15 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1561</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny středeční komentáře s Ondřejem Konrádem</title>
+      <description>Rok ztracených iluzí o státním systému penzí. Vrátí přístup politiků ke kybernetické bezpečnosti Českou republiku z doby digitální do papírové? Jaderná energie Melanie Trumpové. Německo chystá radary pro východní křídlo NATO a Ukrajinu. My neděláme nic, my „chceme mír“. Není datové centrum jako datové centrum</description>
+      <guid isPermaLink="false">ef19ee3b-1acd-3f96-b80f-b931052da852</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/7d9a0e7f-8466-4123-8bfc-4682e13e041b.mp3" length="37475181" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1561</itunes:duration>
     </item>
   </channel>
