@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:11:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:44:44 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny nedělní komentáře s Petrem Schwarzem</title>
-      <description>Chvilka napětí. SPD a Motoristé zneužívají svěřené resorty ke kulturním válkám. Mafie, policie a nevyjasněná vražda italského soudce. Za vším hledej levici. Trump opět rozehrál celní poker. Zemřel Warren Buffet</description>
-      <guid isPermaLink="false">9cd82595-70a8-36cb-9f44-35fdccf493de</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/d13c6aa8-dfe9-48c3-bb08-a625e965224c.mp3" length="37237869" type="audio/mpeg"/>
-      <pubDate>Sun, 06 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1552</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny pondělní komentáře s Ondřejem Konrádem</title>
       <description>SPD Tomia Okamury brání vládní koalici plnit její program. Nemovitosti. Přichází čas výhodných nabídek, nebo jen nová realita cen na trhu? Výbuch v Sarově. Česko jako daňový ráj. A na konec glosa Ondřeje Neffa. Moderuje Ondřej Konrád.</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/695a2736-7ef9-4f77-8a95-a60414f5b308.mp3" length="37406061" type="audio/mpeg"/>
       <pubDate>Thu, 17 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1559</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny páteční komentáře s Petrem Schwarzem</title>
+      <description>V bludném kruhu. Izrael bude vyšetřovat, ne všichni se radují. Průšvih jménem superdávka. Ferrari, značka v plusu. Osmadvacet dnů</description>
+      <guid isPermaLink="false">37201b85-0bed-3e91-b0e2-e19bc018db27</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/23840f22-b895-48f8-8f3f-82949b1333af.mp3" length="37313325" type="audio/mpeg"/>
+      <pubDate>Fri, 18 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1555</itunes:duration>
     </item>
   </channel>
 </rss>
