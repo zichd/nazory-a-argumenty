@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:44:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:51:46 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny pondělní komentáře s Ondřejem Konrádem</title>
-      <description>SPD Tomia Okamury brání vládní koalici plnit její program. Nemovitosti. Přichází čas výhodných nabídek, nebo jen nová realita cen na trhu? Výbuch v Sarově. Česko jako daňový ráj. A na konec glosa Ondřeje Neffa. Moderuje Ondřej Konrád.</description>
-      <guid isPermaLink="false">07bb3b95-9672-3804-9f3c-cd43bcfcf30a</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/6d270cde-6bd3-41b6-b725-449a731c5b32.mp3" length="37347309" type="audio/mpeg"/>
-      <pubDate>Mon, 07 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1556</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny úterní komentáře s Petrem Hartmanem</title>
       <description>Lidovecká cesta vzhůru je lemovaná i chybami. Odvolání Eduarda Stehlíka. AfD stojí před proražením protipožární zdi. Spálení Německa zatím nehrozí, popálení ano. Ministr Metnar útočí na slovo „migrant“. A na konec glosa Ivy Pekárkové. Moderuje Petr Hartman.</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/23840f22-b895-48f8-8f3f-82949b1333af.mp3" length="37313325" type="audio/mpeg"/>
       <pubDate>Fri, 18 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1555</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny sobotní komentáře s Kamilou Pešekovou</title>
+      <description>Nový šéf NG potřebuje nadstandardní finanční podporu ministra Klempíře, jinak nemůže uspět. Rusové unášejí ukrajinské děti a kluky cvičí proti jejich vlasti, proti jejich rodičům. Umělá inteligence tématem i pro francouzské kandidáty prezidentských voleb. 2027: Rok ztracených iluzí o státním systému penzí. S hledáním „svého“ prezidenta se koalice zapotí. Nové vedení Prahy chce zakročit proti Airbnb, levnější nájmy pro místní z toho nebudou</description>
+      <guid isPermaLink="false">f240294c-435c-38a2-8649-ff79e970cf4c</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/49e0ba2b-afbc-4f6d-b95d-06b07f8632a3.mp3" length="37192365" type="audio/mpeg"/>
+      <pubDate>Sat, 19 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1550</itunes:duration>
     </item>
   </channel>
 </rss>
