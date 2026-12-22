@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:11:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:56:50 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny čtvrteční komentáře s Janem Fingerlandem</title>
-      <description>Babišův střet zájmů dominuje ročnímu výročí jeho vlády. AOC míří do Senátu. Koho nasadí americká levice do boje o Bílý dům? Když padají automobilové ikony. Kompromis není totéž, co potupný obrat. Co ohrožuje naši politiku</description>
-      <guid isPermaLink="false">582bd00a-9e35-3249-bcb0-7ae12a37fd3c</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/543131b6-31d1-4ecf-9252-8c3050c53bf0.mp3" length="37387629" type="audio/mpeg"/>
-      <pubDate>Thu, 10 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1558</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny páteční komentáře s Petrem Schwarzem</title>
       <description>O neexistujícím rozhovoru. Vrána k vráně sedá. Izrael čeká nová éra. Zatím nikdo neví, jak moc nová. KDU vs. Cyril Svoboda ve vládních službách. Co (ne)řekl Putin. To byl fór</description>
@@ -105,11 +97,19 @@
     </item>
     <item>
       <title>Poslechněte si všechny pondělní komentáře s Ondřejem Konrádem</title>
-      <description>Proč to vidí ministr obrany Zůna jinak než prezident, šéf NATO i premiér. Daně a umělá inteligence. Končí Zalužnyj ve funkci vyslance a míří na prezidentský post? Svatý František: světec, který dal Vánocům betlém. A na konec glosa Ondřeje Neffa. Moderuje Ondřej Konrád.</description>
+      <description>Proč to vidí ministr obrany Zůna jinak než prezident, šéf NATO i premiér. Daně a umělá inteligence. Končí Zalužnyj ve funkci vyslance a míří na prezidentský post? AfD se pustila do demontáže veřejnoprávních médií. A na konec glosa Ondřeje Neffa. Moderuje Ondřej Konrád.</description>
       <guid isPermaLink="false">d2a28c2c-9d78-3f7b-826d-9ed9f740bcf3</guid>
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/3542dc46-5bc7-4913-97f3-19d9d265c935.mp3" length="37474605" type="audio/mpeg"/>
       <pubDate>Mon, 21 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1561</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny úterní komentáře s Kamilou Pešekovou</title>
+      <description>Patologická hrubost v politice se propisuje i do našich životů. Ztratil J. D. Vance šanci být nástupcem Trumpa? Kongres dal Trumpovi facku skrze Epstein Files. Jedna chromá kachna jaro nedělá. Svatý František: světec, který dal Vánocům betlém. A na konec glosa Ivy Pekárkové. Moderuje Kamila Pešeková.</description>
+      <guid isPermaLink="false">58212943-5fed-31c3-81e6-a52fcefb525f</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/3f24e23e-9e12-42c1-b13d-3d2f8e052603.mp3" length="37441773" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1560</itunes:duration>
     </item>
   </channel>
 </rss>
