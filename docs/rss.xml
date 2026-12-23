@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:56:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:52:22 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny páteční komentáře s Petrem Schwarzem</title>
-      <description>O neexistujícím rozhovoru. Vrána k vráně sedá. Izrael čeká nová éra. Zatím nikdo neví, jak moc nová. KDU vs. Cyril Svoboda ve vládních službách. Co (ne)řekl Putin. To byl fór</description>
-      <guid isPermaLink="false">084b7464-36b5-3d2d-967b-27cfe435c85b</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/dbf4c19c-9aaa-4eac-91d0-133b56dac922.mp3" length="37401453" type="audio/mpeg"/>
-      <pubDate>Fri, 11 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1558</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny sobotní komentáře s Ondřejem Konrádem</title>
       <description>Babiš vyhlásil „válku kratomu“. Co (ne)řekl Putin. David Lisnard, nová tvář francouzských prezidentských voleb. Bezmračné nebe nad Španělskem? Nemovitosti: přichází čas výhodných nabídek nebo jen nová realita cen na trhu? V pasti středních příjmů. Navždy?</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/3f24e23e-9e12-42c1-b13d-3d2f8e052603.mp3" length="37441773" type="audio/mpeg"/>
       <pubDate>Tue, 22 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1560</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny středeční komentáře s Ondřejem Konrádem</title>
+      <description>Radko Kubičko in memoriam... Šťastnou a veselou multikrizi. Nový francouzský prezident může mít svázané ruce. Muskův akciový dar malým Američánkům. Vděčnost posiluje pozitivní myšlení a může vést ke šťastnějšímu životu</description>
+      <guid isPermaLink="false">10122467-ee31-3ac4-a96f-6cdda96b8525</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/83993bb1-0d8b-4368-ad3d-5a92ac1f75d7.mp3" length="37468269" type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1561</itunes:duration>
     </item>
   </channel>
 </rss>
