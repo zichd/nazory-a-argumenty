@@ -11,7 +11,7 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:52:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:41:07 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
@@ -110,6 +110,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/83993bb1-0d8b-4368-ad3d-5a92ac1f75d7.mp3" length="37468269" type="audio/mpeg"/>
       <pubDate>Wed, 23 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1561</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si sváteční diskusi u kulatého stolu s Petrem Schwarzem</title>
+      <description>Význam Vánoc, jak se česká společnost měnila v končícím roce či co mohou společnosti dnes přinášet církve – to jsou některé z témat, o kterých u štědrodenního kulatého stolu hovoří katolický kněz, teolog, sociolog, filosof Tomáš Halík, evangelický farář Pavel Pokorný, synodní senior českobratrské církve evangelické a historik a odborník na církevní dějiny Jaroslav Šebek. Moderuje Petr Schwarz</description>
+      <guid isPermaLink="false">9665388</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/portal.rozhlas.cz/sites/default/files/audios/f6df0b7f230292b60bde3479e64f50b9.mp3" length="68929920" type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>2872</itunes:duration>
     </item>
   </channel>
 </rss>
