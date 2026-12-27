@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:49:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:20:44 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny nedělní komentáře s Ondřejem Konrádem</title>
-      <description>Rakousko udělalo malinký krůček ke zvýšení své obranyschopnosti. Babiš v Hanoji, Tusk v Pekingu. Cílem bylo srovnat obchod a v případě Tuska i mír na Ukrajině. Šíření nenávisti se vláda rozhodla ignorovat. Make Love not War. Andrej Babiš byl před rokem potřetí jmenován premiérem. Posbírej teď, rozluštíš později</description>
-      <guid isPermaLink="false">72be1f80-ecb3-374e-9d7f-76eb378ad116</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/9129f260-66a9-4fd9-a56f-ccf095138b99.mp3" length="36740781" type="audio/mpeg"/>
-      <pubDate>Sun, 13 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1531</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny pondělní komentáře s Kamilou Pešekovou</title>
       <description>Robert Fico ukazuje, jak v předvolebním roce rozvrátit hospodaření státu. Komu pomůže vánoční příměří? Žádost o omezení Airbnb znovu na stole. Demokraté se mohli postavit proti Trumpově válce. Raději počkají do jara. A na konec glosa Ondřeje Neffa. Moderuje Kamila Pešeková.</description>
@@ -110,6 +102,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/portal.rozhlas.cz/sites/default/files/audios/f6df0b7f230292b60bde3479e64f50b9.mp3" length="68929920" type="audio/mpeg"/>
       <pubDate>Thu, 24 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>2872</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny nedělní komentáře s Ondřejem Konrádem</title>
+      <description>Rok 2026 se nesl ve znamení napětí mezi Hradem a vládou. Opozice netečně přihlíží devastaci naší armády. Rok 2026 přinesl v Německu posílení radikálů nalevo i napravo a konečně i slabý růst. Návrat Felixe Dzeržinského na náměstí i do života. Mizerná vyhlídka na nové vedení OSN</description>
+      <guid isPermaLink="false">b8616e69-55eb-3593-a66a-c1d2c15f79ff</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/400b0faa-64a0-4a83-ab41-acbfd6fb04ae.mp3" length="36855405" type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1536</itunes:duration>
     </item>
   </channel>
 </rss>
