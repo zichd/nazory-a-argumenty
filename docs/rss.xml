@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:20:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:27:42 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny pondělní komentáře s Kamilou Pešekovou</title>
-      <description>Robert Fico ukazuje, jak v předvolebním roce rozvrátit hospodaření státu. Komu pomůže vánoční příměří? Žádost o omezení Airbnb znovu na stole. Demokraté se mohli postavit proti Trumpově válce. Raději počkají do jara. A na konec glosa Ondřeje Neffa. Moderuje Kamila Pešeková.</description>
-      <guid isPermaLink="false">7977367a-ca0c-3a0e-8105-fb37afa83351</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/966da1ee-bea6-4a89-b8e2-455f4242da8b.mp3" length="37320813" type="audio/mpeg"/>
-      <pubDate>Mon, 14 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1555</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny úterní komentáře s Petrem Hartmanem</title>
       <description>S hledáním svého prezidenta se koalice zapotí. Možná to nakonec vzdá. Policejní prezident na odchodu. Izraelská vláda: pohled zblízka. Čeká nás „renesance Evropy“? A nakonec glosa Ivy Pekárkové. Moderuje Petr Hartman.</description>
@@ -104,12 +96,36 @@
       <itunes:duration>2872</itunes:duration>
     </item>
     <item>
+      <title>Poslechněte si sváteční diskusi u kulatého stolu s Patricií Polanskou</title>
+      <description>Ukázal rok 2026, první rok koaliční vlády ANO, SPD a Motoristů sobě, že předseda ANO Andrej Babiš je silným premiérem? Jak se daří plnit vládní sliby? A nepromarnila opozice letošní rok? Hosty diskuse u kulatého stolu jsou komentátoři Julie Hrstková, Lukáš Jelínek a Petr Hartman. Moderuje Patricie Polanská</description>
+      <guid isPermaLink="false">1a7abf45-e77e-3b27-a621-6acbeee3fed5</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/portal.rozhlas.cz/sites/default/files/audios/d0c1f532c79288864daad9d944b2095f.mp3" length="69695488" type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>2904</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si sváteční diskusi u kulatého stolu s Ondřejem Konrádem</title>
+      <description>O nejpodstatnějších světových událostech roku 2026 diskutují: předseda Občanského institutu a pulicista Roman Joch a zahraničněpolitičtí analytikové Českého rozhlasu a komentátoři Názorů a argumentů Jan Fingerland a Viktor Daněk. Moderuje Ondřej Konrád</description>
+      <guid isPermaLink="false">62cf5ed6-69ea-3e39-8ae0-c4286b453faf</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/portal.rozhlas.cz/sites/default/files/audios/fe31ab833d38509e69789fa30303c353.mp3" length="69569856" type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>2899</itunes:duration>
+    </item>
+    <item>
       <title>Poslechněte si všechny nedělní komentáře s Ondřejem Konrádem</title>
       <description>Rok 2026 se nesl ve znamení napětí mezi Hradem a vládou. Opozice netečně přihlíží devastaci naší armády. Rok 2026 přinesl v Německu posílení radikálů nalevo i napravo a konečně i slabý růst. Návrat Felixe Dzeržinského na náměstí i do života. Mizerná vyhlídka na nové vedení OSN</description>
       <guid isPermaLink="false">b8616e69-55eb-3593-a66a-c1d2c15f79ff</guid>
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/400b0faa-64a0-4a83-ab41-acbfd6fb04ae.mp3" length="36855405" type="audio/mpeg"/>
       <pubDate>Sun, 27 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1536</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny pondělní komentáře s Kamilou Pešekovou</title>
+      <description>Ministr školství Robert Plaga hlavně brzdil nápady koaličních partnerů. Vánoční pozdrav premiéra Babiše. Doporučení z Německa pro mladé: pracujte rukama. Příměří na Ukrajině a co bude dál. Jak Sametová revoluce změnila Štědrý den</description>
+      <guid isPermaLink="false">46bf1850-b52e-3a84-8252-b9ab0985edb5</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/deb00f99-21f0-4290-bf4f-d6199aa9ac87.mp3" length="37390509" type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1558</itunes:duration>
     </item>
   </channel>
 </rss>
