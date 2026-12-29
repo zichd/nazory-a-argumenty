@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:27:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:45:59 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny úterní komentáře s Petrem Hartmanem</title>
-      <description>S hledáním svého prezidenta se koalice zapotí. Možná to nakonec vzdá. Policejní prezident na odchodu. Izraelská vláda: pohled zblízka. Čeká nás „renesance Evropy“? A nakonec glosa Ivy Pekárkové. Moderuje Petr Hartman.</description>
-      <guid isPermaLink="false">782b039b-1c23-391f-8719-1081065f26b3</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/15171c61-03e8-4b58-9959-92b73604ca4e.mp3" length="37468845" type="audio/mpeg"/>
-      <pubDate>Tue, 15 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1561</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny středeční komentáře s Ondřejem Konrádem</title>
       <description>Rok ztracených iluzí o státním systému penzí. Vrátí přístup politiků ke kybernetické bezpečnosti Českou republiku z doby digitální do papírové? Jaderná energie Melanie Trumpové. Německo chystá radary pro východní křídlo NATO a Ukrajinu. My neděláme nic, my „chceme mír“. Není datové centrum jako datové centrum</description>
@@ -126,6 +118,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/deb00f99-21f0-4290-bf4f-d6199aa9ac87.mp3" length="37390509" type="audio/mpeg"/>
       <pubDate>Mon, 28 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1558</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny úterní komentáře s Petrem Schwarzem</title>
+      <description>Českou politiku v roce 2026 zahltily střety o instituce a kompetence. Rok 2026 v Evropské unii. Rok 2027 bude těžký. Kde brát naději, že se to zlepší, že přijdou lepší časy? Jak si AI místo práce uspořádala svatbu. Příliš ustaraný Colin</description>
+      <guid isPermaLink="false">7cadc467-6172-3f17-8791-463137f9d9b5</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/92238d55-cfd9-4266-b4f5-8340a554b91f.mp3" length="37342701" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1556</itunes:duration>
     </item>
   </channel>
 </rss>
