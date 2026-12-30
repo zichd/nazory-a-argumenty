@@ -11,18 +11,10 @@
       <link>https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76</link>
     </image>
     <language>cs</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:45:59 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:15:18 +0000</lastBuildDate>
     <itunes:author>Český rozhlas</itunes:author>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Každý den pohled pod povrch událostí doma i ve světě. Komentáře, analýzy. Informace, rozhovory a debaty.&lt;br&gt;&lt;br&gt;Všechny díly podcastu Názory a argumenty můžete pohodlně poslouchat v mobilní aplikaci mujRozhlas pro &lt;a href="https://play.google.com/store/apps/details?id=cz.rozhlas.mujrozhlas"&gt;Android&lt;/a&gt; a &lt;a href="https://apps.apple.com/cz/app/id1455654616"&gt;iOS&lt;/a&gt; nebo na webu &lt;a href="https://www.mujrozhlas.cz/rapi/view/show/f4133d64-ccb2-30e7-a70f-23e9c54d8e76?utm_source=rss&amp;utm_medium=podcast&amp;utm_campaign=f4133d64-ccb2-30e7-a70f-23e9c54d8e76_description"&gt;mujRozhlas.cz&lt;/a&gt;.</itunes:summary>
-    <item>
-      <title>Poslechněte si všechny středeční komentáře s Ondřejem Konrádem</title>
-      <description>Rok ztracených iluzí o státním systému penzí. Vrátí přístup politiků ke kybernetické bezpečnosti Českou republiku z doby digitální do papírové? Jaderná energie Melanie Trumpové. Německo chystá radary pro východní křídlo NATO a Ukrajinu. My neděláme nic, my „chceme mír“. Není datové centrum jako datové centrum</description>
-      <guid isPermaLink="false">ef19ee3b-1acd-3f96-b80f-b931052da852</guid>
-      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/7d9a0e7f-8466-4123-8bfc-4682e13e041b.mp3" length="37475181" type="audio/mpeg"/>
-      <pubDate>Wed, 16 Dec 2026 12:10:00 +0000</pubDate>
-      <itunes:duration>1561</itunes:duration>
-    </item>
     <item>
       <title>Poslechněte si všechny čtvrteční komentáře s Janem Fingerlandem</title>
       <description>Svoboda. Cyril. Budoucí šéfka německé SPD: kladivo na AfD, nebo na koaliční CDU? Výměna zajatců. Nejde o jednotlivé ministry, ale o ucelený obraz. Generační zkušenost s kastrací paměti</description>
@@ -126,6 +118,14 @@
       <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/92238d55-cfd9-4266-b4f5-8340a554b91f.mp3" length="37342701" type="audio/mpeg"/>
       <pubDate>Tue, 29 Dec 2026 12:10:00 +0000</pubDate>
       <itunes:duration>1556</itunes:duration>
+    </item>
+    <item>
+      <title>Poslechněte si všechny středeční komentáře s Petrem Schwarzem</title>
+      <description>Ekonomika 2026: Nevíme proč, ale odolní jsme byli. Agrese proti Ukrajině v roce 2026: Bez důvodu k optimismu. Trumpovi letos šlo víc o války než o Američany. Co se dělo v americkém potažmo světovém techbyznysu 2026</description>
+      <guid isPermaLink="false">59b4fbec-9b1a-3773-92cb-43ec112c54a9</guid>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/croaod.cz/download/d4e547de-d39e-4d95-b5d4-3272cce33831.mp3" length="37020141" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 12:10:00 +0000</pubDate>
+      <itunes:duration>1542</itunes:duration>
     </item>
   </channel>
 </rss>
